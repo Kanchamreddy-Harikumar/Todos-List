@@ -1,0 +1,135 @@
+body{
+    margin:0px;
+    padding:0px;
+}
+.bgContainer{
+    width:100%;
+    height:100vh;
+}
+.todoContainer{
+    height:100%;
+    width:450px;
+}
+.topContainer{
+    height:350px;
+    width:450px;
+}
+.todoHeading{
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    font-family:"Roboto";
+    color:blue;
+}
+.addButton{
+    margin-left:10px;
+    height:25px;
+    width:50px;
+    border-radius:4px;
+    background-color:blue;
+    color:white;
+    border:none;
+}
+.inputContainer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.bottomContainer{
+    height:650px;
+    width:450px;
+}
+.unOrderedList{
+    list-style-type:none;
+    padding-left:0px;
+    margin-top:0px;
+}
+
+@media screen and (min-width:768px){
+    .bgContainer{
+        padding:20px;
+        box-sizing:border-box;
+        background-color:aqua;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+    .todoContainer{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        border-radius:8px;
+        box-shadow:0px 0px 15px gray;
+        background-color:white;
+        border-width:2px;
+        border-style:solid;
+        border-color:orangered; 
+    }
+    .topContainer{
+        border-top-left-radius:8px;
+        border-top-right-radius: 8px;
+        border-bottom:2px;
+        border-bottom-color:black;
+        border-bottom-style:solid;
+        background-color:white;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+    .bottomContainer{
+        border-bottom-left-radius:8px;
+        border-bottom-right-radius:8px;
+        background-color:white;
+        overflow-y:auto;
+    }
+    .todo-item-container{
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+        padding:5px;
+        margin:10px;
+        border-radius:5px;
+        border:1px solid grey;
+        box-shadow:0px 0px 5px lightgrey;
+    }
+    .label-container{
+        margin-left:10px;
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        border-radius:5px;
+        border-left-width:5px;
+        border-left-style:solid;
+        border-left-color:green;
+        border-top-color: lightgrey;
+        border-bottom-color: lightgrey;
+        border-right-color: lightgrey;
+        border-top-width:1px;
+        border-bottom-width:1px;
+        border-right-width:1px;
+        border-top-style: solid;
+        border-bottom-style: solid;
+        border-right-style: solid;
+        width:350px;
+        padding:5px;
+        box-sizing:border-box;
+    }
+    .saveButton{
+        margin:45px;
+        height:30px;
+        width:70px;
+        border-radius:4px;
+        background-color:blue;
+        color:white;
+        border:none;
+    }
+    .checkbox-label{
+        font-family:"Roboto";
+        font-size:16px; 
+        font-weight:500;
+        margin-left:10px;
+        color:red;
+    }
+}
+
